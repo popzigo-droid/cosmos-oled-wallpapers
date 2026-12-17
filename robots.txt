@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://popzigo-droid.github.io/cosmos-oled-wallpapers/sitemap.xml
